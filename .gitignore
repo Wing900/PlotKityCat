@@ -64,3 +64,5 @@ designcard-tec.md
 # Local browser automation and exports
 /tools/moodle/
 /tools/aliyunpan/
+/tools/ocr-*.md
+/tools/ocr-imgs.py
